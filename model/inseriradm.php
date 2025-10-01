@@ -11,7 +11,6 @@ if (isset($_POST['Cadastrar'])) {
         header('Location: ../view/cadadm.php');
         exit();
     }
-
     $conn = new Caminho();
     $pdo = $conn->getConn();
 
